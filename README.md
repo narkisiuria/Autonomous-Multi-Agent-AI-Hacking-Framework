@@ -1,4 +1,4 @@
-# Autonomous Multi Agent Hacking Framework
+# Autonomous Multi Agent Hacking Framework Which Specializes in CTFs
 
 An autonomous hacking system where LLM agents work together by following a leader agent to simulate red-team attacks and chain security flaws on their own.
 
