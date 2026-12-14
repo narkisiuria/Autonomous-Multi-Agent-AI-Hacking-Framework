@@ -1,5 +1,11 @@
 # Autonomous Multi Agent Hacking Framework Which Specializes in CTFs
 
+![Python](https://img.shields.io/badge/Language-Python-yellow)
+![LLM](https://img.shields.io/badge/Core-Multi--Agent%20LLM-purple)
+![Platform](https://img.shields.io/badge/Platform-Kali%20Linux%20%2F%20Docker-blue)
+![Category](https://img.shields.io/badge/Category-AI%20Red%20Teaming%20%2F%20CTF-critical)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 An autonomous hacking system where LLM agents work together by following a leader agent to simulate red-team attacks and chain security flaws on their own.
 
 ## 🛠️ Repository Structure
